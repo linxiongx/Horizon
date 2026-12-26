@@ -1,0 +1,30 @@
+name: WeChat Login (one-time)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  wechat-login:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.26"
+      - name: Install dependencies
+        run: uv sync
+      - name: Prepare config
+        run: cp data/config.github.json data/config.json
+      - name: WeChat QR login
+        run: uv run horizon-wechat login
+      - name: Upload WeChat session
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wechat-session
+          path: data/wechat_session.json
+          if-no-files-found: warn
