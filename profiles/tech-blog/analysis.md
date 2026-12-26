@@ -15,3 +15,9 @@ Evaluate whether a technology blog post rewards careful reading and gives techni
 Consider the clarity of the motivating problem, originality of the central insight, technical depth, quality of evidence, honesty about tradeoffs and limitations, practical specificity, and long-term usefulness. Distinguish measured results from vendor claims and author opinion. Do not reward length by itself, polished marketing language, brand reputation, or novelty without evidence.
 
 Use three to five specific topic tags.
+
+# Scoring discipline
+
+- Old posts resurfacing on forums, reposts without addition, and opinion-only essays cap at 5-6 unless they add verifiable new facts or first-hand results.
+- When an item sits between two bands, pick the lower band unless the evidence clearly supports the higher one. Do not use 7 as a default.
+- Reward concrete engineering detail: numbers, benchmarks, tradeoffs learned, and reproducible steps.
